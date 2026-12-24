@@ -16,11 +16,11 @@ WXExport_FILES = \
 	Sources/WXContactListViewController.m \
 	Sources/WXChatPreviewViewController.m
 
-WXExport_CFLAGS = -fobjc-arc -ISources -Wno-deprecated-declarations
+WXExport_CFLAGS = -fobjc-arc -ISources -Wno-deprecated-declarations -Wno-nullability-completeness
 PTRAUTH_FLAG := $(shell clang --target=arm64e-apple-ios15.0 -fno-ptrauth-objc-class-ro -x objective-c -c /dev/null -o /dev/null 2>/dev/null && echo -fno-ptrauth-objc-class-ro)
 WXExport_CFLAGS += $(PTRAUTH_FLAG)
 
-WXExport_FRAMEWORKS = UIKit Foundation
+WXExport_FRAMEWORKS = UIKit Foundation QuartzCore
 WXExport_LIBRARIES = sqlite3
 WXExport_CODESIGN_FLAGS = -S$(CURDIR)/entitlements.plist
 

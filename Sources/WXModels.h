@@ -1,5 +1,7 @@
 #import <Foundation/Foundation.h>
 
+NS_ASSUME_NONNULL_BEGIN
+
 typedef NS_ENUM(NSInteger, WXContactCategory) {
     WXContactCategoryFriend = 0,
     WXContactCategoryDeleted = 1,
@@ -43,3 +45,5 @@ typedef NS_ENUM(NSInteger, WXContactCategory) {
 - (NSString *)displayTitle;
 - (NSString *)formattedDBSize;
 @end
+
+NS_ASSUME_NONNULL_END

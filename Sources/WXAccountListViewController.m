@@ -4,7 +4,7 @@
 
 @interface WXAccountListViewController ()
 @property (nonatomic, strong) NSArray<WXAccount *> *accounts;
-@property (nonatomic, copy, nullable) NSString *errorMessage;
+@property (nonatomic, copy) NSString *errorMessage;
 @property (nonatomic, strong) NSDateFormatter *dateFormatter;
 @end
 
